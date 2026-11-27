@@ -2,8 +2,8 @@
 
 int main()
 {
-    int inp, outp[20] = {65}, i = 0;
-	while ((inp = getchar()) != EOF) {
+    int inp, outp[100] = {0}, i = 0;
+	while ((inp = getchar()) != '\n') {
 		if (i > 0 && inp == ' ' && outp[i - 1] == inp)
 			continue;
 		else
